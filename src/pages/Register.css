@@ -1,0 +1,117 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  overflow-y: auto;
+  background: #f5f5f8;
+  font-family: Arial, Helvetica, sans-serif
+}
+
+
+/* Full page center */
+.signup-page {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The card */
+.signup-container {
+  width: 450px;
+  background: #fff;
+  padding: 40px 35px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.06);
+  box-sizing: border-box;
+}
+
+/* Icon */
+.signup-icon {
+  font-size: 26px;
+  color: #2463f4;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.signup-title {
+  font-size: 26px;
+  margin: 0 0 25px 0;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* Form */
+.signup-form {
+  text-align: left;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Inputs */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 18px;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+  border-color: #2463f4;
+}
+
+/* Password field */
+.password-field {
+  position: relative;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  cursor: pointer;
+}
+
+/* Button */
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2463f4;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signup-btn:hover {
+  background: #0f4be0;
+}
+
+/* Link */
+.login-text {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+
+.login-text a {
+  color: #2463f4;
+  font-weight: 600;
+  text-decoration: none;
+}

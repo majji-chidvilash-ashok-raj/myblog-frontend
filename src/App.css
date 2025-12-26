@@ -1,0 +1,51 @@
+body {
+  font-family: Arial;
+  background: #f7f7f7;
+  margin: 0;
+}
+
+.nav {
+  padding: 15px 20px;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.nav a {
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.btn-link {
+  border: none;
+  background: none;
+  color: red;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  padding: 10px 15px;
+  background: dodgerblue;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+}
